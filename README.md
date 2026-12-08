@@ -4,7 +4,7 @@ description: "Découvre comment explorer l'arborescence de ton système de fichi
 show_toc: true
 ---
 
-# Introduction
+## Introduction
 
 Le développeur doit souvent utiliser le terminal pour travailler sur son ordinateur afin d'effectuer diverses opérations.
 Le terminal peut sembler effrayant à première vue.
@@ -218,13 +218,13 @@ Cette ressource couvre beaucoup plus de commandements que cette ressource, mais 
 
 ---
 
-# 💪 Challenge
+## 💪 Challenge
 
 Tu as gardé ton terminal ouvert comme demandé, n'est-ce pas ?
 
 1. Dans le menu *Édition* en haut de la fenêtre du terminal, clique sur "Tout sélectionner".
 2. Dans le même menu, clique sur "Copier".
 
-# 🧐 Critères d'acceptation
+### 🧐 Critères d'acceptation
 
 - [ ] Avoir utilisé les commandes `ls`, `pwd` et `cd`. Les exemples suivants sont donnés dans l'étape "Explorer l'arborescence avec le terminal".
